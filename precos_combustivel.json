@@ -5,7 +5,7 @@
     "SC": { "nome": "Santa Catarina", "gasolina": 5.65, "diesel": 5.35 },
     "RS": { "nome": "Rio Grande do Sul", "gasolina": 5.90, "diesel": 6.26 },
     "SP": { "nome": "São Paulo", "gasolina": 5.80, "diesel": 5.97 },
-    "RJ": { "nome": "Rio de Janeiro", "gasolina": 6.10, "diesel": 5.91 },
+    "RJ": { "nome": "Rio de Janeiro", "gasolina": 6.10, "diesel": 5.90 },
     "BA": { "nome": "Bahia", "gasolina": 6.30, "diesel": 5.89 },
     "CE": { "nome": "Ceará", "gasolina": 6.05, "diesel": 5.85 },
     "MG": { "nome": "Minas Gerais", "gasolina": 5.75, "diesel": 5.75 },
