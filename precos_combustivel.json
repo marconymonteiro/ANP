@@ -1,0 +1,31 @@
+{
+  "last_updated": "2025-04-05",
+  "estados": {
+    "PR": { "nome": "Paraná", "gasolina": 5.60, "diesel": 5.68 },
+    "SC": { "nome": "Santa Catarina", "gasolina": 5.65, "diesel": 5.35 },
+    "RS": { "nome": "Rio Grande do Sul", "gasolina": 5.90, "diesel": 6.26 },
+    "SP": { "nome": "São Paulo", "gasolina": 5.80, "diesel": 5.97 },
+    "RJ": { "nome": "Rio de Janeiro", "gasolina": 6.10, "diesel": 5.91 },
+    "BA": { "nome": "Bahia", "gasolina": 6.30, "diesel": 5.89 },
+    "CE": { "nome": "Ceará", "gasolina": 6.05, "diesel": 5.85 },
+    "MG": { "nome": "Minas Gerais", "gasolina": 5.75, "diesel": 5.75 },
+    "GO": { "nome": "Goiás", "gasolina": 5.70, "diesel": 5.91 },
+    "RR": { "nome": "Roraima", "gasolina": 5.70, "diesel": 6.84 },
+    "DF": { "nome": "Distrito Federal", "gasolina": 5.70, "diesel": 6.08 },
+    "MS": { "nome": "Mato Grosso do Sul", "gasolina": 5.70, "diesel": 5.98 },
+    "MT": { "nome": "Mato Grosso", "gasolina": 5.70, "diesel": 6.38 },
+    "PB": { "nome": "Paraíba", "gasolina": 5.70, "diesel": 5.47 },
+    "AP": { "nome": "Amapá", "gasolina": 5.70, "diesel": 6.39 },
+    "AM": { "nome": "Amazonas", "gasolina": 5.70, "diesel": 5.69 },
+    "RN": { "nome": "Rio Grande do Norte", "gasolina": 5.70, "diesel": 6.49 },
+    "TO": { "nome": "Tocantins", "gasolina": 5.70, "diesel": 6.07 },
+    "RO": { "nome": "Rondônia", "gasolina": 5.70, "diesel": 5.92 },
+    "AC": { "nome": "Acre", "gasolina": 5.70, "diesel": 7.51 },
+    "MA": { "nome": "Maranhão", "gasolina": 5.70, "diesel": 5.65 },
+    "PI": { "nome": "Piauí", "gasolina": 5.70, "diesel": 5.89 },
+    "ES": { "nome": "Espírito Santo", "gasolina": 5.70, "diesel": 6.14 },
+    "AL": { "nome": "Alagoas", "gasolina": 5.70, "diesel": 5.87 },
+    "PA": { "nome": "Pará", "gasolina": 5.70, "diesel": 6.04 },
+    "PE": { "nome": "Pernambuco", "gasolina": 5.70, "diesel": 5.63 }
+  }
+}
